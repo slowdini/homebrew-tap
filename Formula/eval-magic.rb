@@ -1,25 +1,25 @@
 class EvalMagic < Formula
   desc "One-stop CLI for running skill evals — measure whether an agent skill actually shifts behavior."
   homepage "https://github.com/slowdini/eval-magic"
-  version "0.12.0"
+  version "0.13.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/slowdini/eval-magic/releases/download/v0.12.0/eval-magic-aarch64-apple-darwin.tar.xz"
-      sha256 "2be190b3231bea966fc73f93a3598932e0b15766d6359cad2a241633f9871c5f"
+      url "https://github.com/slowdini/eval-magic/releases/download/v0.13.0/eval-magic-aarch64-apple-darwin.tar.xz"
+      sha256 "d8a47343bcde86e3c7bd73abcb6b047dc96dcf61a2edd621de3239746be0816b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/slowdini/eval-magic/releases/download/v0.12.0/eval-magic-x86_64-apple-darwin.tar.xz"
-      sha256 "43f7bdc8071e09e02dab2ad45dc74d848c92ad2256f6c07084253e962df11189"
+      url "https://github.com/slowdini/eval-magic/releases/download/v0.13.0/eval-magic-x86_64-apple-darwin.tar.xz"
+      sha256 "6194a94227b84521f741e5eb39e691401809e03953219bb05a5faad3394cc34c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/slowdini/eval-magic/releases/download/v0.12.0/eval-magic-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f26c2a051eaf16a0163cc4343552af7d1be3569bfeb44e5f3106d539d562ca8d"
+      url "https://github.com/slowdini/eval-magic/releases/download/v0.13.0/eval-magic-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "edb69f52c14c04b206a42911906756d0bef304bfe385bc825f08f645f1f28c5c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/slowdini/eval-magic/releases/download/v0.12.0/eval-magic-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "463465e7713bdd47815cf25fce57c4b6daa8b928d61a6b74f58bfa28585c14f7"
+      url "https://github.com/slowdini/eval-magic/releases/download/v0.13.0/eval-magic-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "230619f39fc88ba1e09893072c203e9f76179a8ff2eaf3c1349a73fb12dd1266"
     end
   end
   license "MIT"
